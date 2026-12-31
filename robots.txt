@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kebianos.com/sitemap.xml
+Sitemap: https://docs.kebianos.com/sitemap.xml
