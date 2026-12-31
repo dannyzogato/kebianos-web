@@ -1,6 +1,7 @@
 body {
     color: #ffffff;
     background-color: #000000;
+    margin: 0 0;
 }
 
 h1 {
@@ -10,11 +11,15 @@ h1 {
     font-family: Arial, sans-serif;
     margin: 0;
 }
-
+.logo-kebianos-div {
+    display: flex;
+    justify-content: flex-start;
+}
 header {
     background-color: #10204e;
     color: white;
     padding: 20px 20px;
+    justify-content: space-between;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -26,6 +31,7 @@ header {
     z-index: 5;
     /*background: var(--navy);*/
     border-bottom: 2px solid color#114dc5;
+    
 }
 p {
     font-family: Arial, sans-serif;
@@ -71,6 +77,10 @@ a {
     grid-template-columns: 1.1fr 0.75fr;
     gap: 70px;
     align-items: end;
+}
+.kebianos-layout {
+    grid-template-columns: 300px minmax(0, 770px);
+    gap: 24px;
 }
 .Link-1 {
     color: #6a69c2;
